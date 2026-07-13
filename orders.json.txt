@@ -25,5 +25,14 @@
     "quantity": 1,
     "price": 2500,
     "status": "Pending"
+  },
+  {
+    "orderId": 5004,
+    "customerId": 1004,
+    "orderDate": "2026-07-17",
+    "product": "Monitor",
+    "quantity": 1,
+    "price": 7500,
+    "status": "Pending"
   }
 ]
